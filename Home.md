@@ -1,3 +1,6 @@
 ### Imaging Service
    * [The Digital Imaging Library](https://robcast.github.io/digilib/)
    * [Image-editor - TOAST UI](https://ui.toast.com/tui-image-editor)
+   * [Canvas Viewer Features](http://fabricjs.com/)
+   * [Image Zoom, Drag, and Crop with HTML5](http://techslides.com/image-zoom-drag-and-crop-with-html5)
+   * [Best of JavaScript](https://bestofjs.org/projects)
