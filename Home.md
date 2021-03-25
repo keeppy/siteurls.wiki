@@ -5,5 +5,6 @@
    * [Image Zoom, Drag, and Crop with HTML5](http://techslides.com/image-zoom-drag-and-crop-with-html5)
    * [Best of JavaScript](https://bestofjs.org/projects)
    * [Image Recognition Java](https://www.programmersought.com/article/18011514440/)
-   * [Tess4J](https://sourceforge.net/projects/tess4j/)
-   * [Maven Central Repository Search - Tess4J](https://search.maven.org/artifact/net.sourceforge.tess4j/tess4j)
+   * Tes4J
+      - [Tess4J](https://sourceforge.net/projects/tess4j/)
+      - [Maven Central Repository Search - Tess4J](https://search.maven.org/artifact/net.sourceforge.tess4j/tess4j)
