@@ -9,3 +9,4 @@
       - [Tess4J](https://sourceforge.net/projects/tess4j/)
       - [Maven Central Repository Search - Tess4J](https://search.maven.org/artifact/net.sourceforge.tess4j/tess4j)
       - [Optical Character Recognition (OCR) With TESS4J](https://dzone.com/articles/optical-character-recognition-ocr-with-tess4j)
+      - [Optical Character Recognition with Tesseract](https://www.baeldung.com/java-ocr-tesseract)
