@@ -4,3 +4,4 @@
    * [Fabric.js - Javascript HTML5 canvas library](http://fabricjs.com/)
    * [Image Zoom, Drag, and Crop with HTML5](http://techslides.com/image-zoom-drag-and-crop-with-html5)
    * [Best of JavaScript](https://bestofjs.org/projects)
+   * [Image Recognition Java](https://www.programmersought.com/article/18011514440/)
