@@ -13,3 +13,6 @@
 
 ### UML Design
    * [C4 모델과 C4-PlantUML을 이용한 소프트웨어 구조 다이어그램 만들기](https://engineering.linecorp.com/ko/blog/diagramming-c4-model-c4-plantuml/)
+
+### PlantUML
+   * [시퀀스 다이어그램](https://plantuml.com/ko/sequence-diagram)
