@@ -10,3 +10,6 @@
       - [Maven Central Repository Search - Tess4J](https://search.maven.org/artifact/net.sourceforge.tess4j/tess4j)
       - [Optical Character Recognition (OCR) With TESS4J](https://dzone.com/articles/optical-character-recognition-ocr-with-tess4j)
       - [Optical Character Recognition with Tesseract](https://www.baeldung.com/java-ocr-tesseract)
+
+### UML Design
+   * [C4 모델과 C4-PlantUML을 이용한 소프트웨어 구조 다이어그램 만들기](https://engineering.linecorp.com/ko/blog/diagramming-c4-model-c4-plantuml/)
