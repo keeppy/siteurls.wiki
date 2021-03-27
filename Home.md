@@ -16,3 +16,5 @@
 
 ### PlantUML
    * [시퀀스 다이어그램](https://plantuml.com/ko/sequence-diagram)
+### Naxus
+   * [Nexus 소개&설치](https://kimseunghyun76.tistory.com/390)
