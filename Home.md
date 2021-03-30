@@ -18,3 +18,6 @@
    * [시퀀스 다이어그램](https://plantuml.com/ko/sequence-diagram)
 ### Naxus
    * [Nexus 소개&설치](https://kimseunghyun76.tistory.com/390)
+
+### SW 개발 도우미
+   * [소프트웨어자산등록](https://www.swbank.kr/asset/assetManage/main.do)
