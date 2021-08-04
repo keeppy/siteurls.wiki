@@ -26,3 +26,6 @@
 
 ### 개발 컨텐츠 모음
    * [고퀄리티⚡개발 컨텐츠 모음](https://github.com/Integerous/goQuality-dev-contents)
+
+### 기타 참고자료
+   * [Java Study](https://github.com/KimHunJin/Study-Book)
